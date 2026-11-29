@@ -1,14 +1,5 @@
-## Hi there 👋
-
-<!-- 💫 About Me:
+ # 💫 About Me:
 I am currently working on plant care reminder application<br>I am currently learning app development.<br>I am working on my college community project.<br>
-- 🌱 I’m currently learning Agentic ai
-- 👯 I’m looking to collaborate on 
-- 🤔 I’m looking for help with community project
-- 💬 Ask me about anything
-- 📫 How to reach me: bchandrika371@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 
 
 ## 🌐 Socials:
