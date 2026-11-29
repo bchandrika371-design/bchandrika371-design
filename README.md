@@ -31,4 +31,3 @@ I am currently working on plant care reminder application<br>I am currently lear
 [![](https://komarev.com/ghpvc/?username=bchandrika371-design&icon=4&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-**bchandrika371-design/bchandrika371-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
